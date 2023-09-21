@@ -5,3 +5,6 @@ Welcome to the yolov5-crossattn wiki!
 
 Last version: 
 [yolov5.zip](https://github.com/erkamkavak/yolov5-crossattn/files/12673940/yolov5.zip)
+
+Lastest version: 
+[yolov5.zip](https://github.com/erkamkavak/yolov5-crossattn/files/12685474/yolov5.zip)
